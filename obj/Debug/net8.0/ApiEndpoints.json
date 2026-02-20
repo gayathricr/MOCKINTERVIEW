@@ -1,0 +1,490 @@
+[
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AddQuestionsController",
+    "Method": "GetAddQuestions",
+    "RelativePath": "api/AddQuestions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AddQuestionsController",
+    "Method": "UpdateAddQuestions",
+    "RelativePath": "api/AddQuestions/{questionid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "questionid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "addques",
+        "Type": "MockInterviewQ_A.Model.AddQuestions",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AddQuestionsController",
+    "Method": "DeleteAddQuestions",
+    "RelativePath": "api/AddQuestions/{questionid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "questionid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AddQuestionsController",
+    "Method": "CreateAddQuestions",
+    "RelativePath": "api/AddQuestions/CreateAddQuestions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "addques",
+        "Type": "MockInterviewQ_A.Model.AddQuestions",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AuthController",
+    "Method": "GetSecureData",
+    "RelativePath": "api/Auth/dashboard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "MockInterviewQA.Model.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AuthController",
+    "Method": "Rgister",
+    "RelativePath": "api/Auth/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "MockInterviewQA.Model.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.AuthController",
+    "Method": "SignUp",
+    "RelativePath": "api/Auth/SignUp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "MockInterviewQA.Model.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.ExamCategoryController",
+    "Method": "GetExamCategory",
+    "RelativePath": "api/ExamCategory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.ExamCategoryController",
+    "Method": "UpdateExamCategory",
+    "RelativePath": "api/ExamCategory/{examcategoryid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "examcategoryid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "examcategory",
+        "Type": "MockInterviewQ_A.Model.ExamCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.ExamCategoryController",
+    "Method": "DeleteExamCategory",
+    "RelativePath": "api/ExamCategory/{examcategoryid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "examcategoryid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.ExamCategoryController",
+    "Method": "CreateExamCategory",
+    "RelativePath": "api/ExamCategory/CreateExamCategory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "examcategory",
+        "Type": "MockInterviewQ_A.Model.ExamCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.FormScoreController",
+    "Method": "GetScores",
+    "RelativePath": "api/FormScore/scores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQA.Controllers.LoginController",
+    "Method": "GetLogin",
+    "RelativePath": "api/Login",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQA.Controllers.LoginController",
+    "Method": "UpdateLogin",
+    "RelativePath": "api/Login/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "lgn",
+        "Type": "MockInterviewQA.Model.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQA.Controllers.LoginController",
+    "Method": "DeleteLogin",
+    "RelativePath": "api/Login/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQA.Controllers.LoginController",
+    "Method": "CreateLogin",
+    "RelativePath": "api/Login/CreateLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lgn",
+        "Type": "MockInterviewQA.Model.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQA.Controllers.LoginController",
+    "Method": "GetSecureData",
+    "RelativePath": "api/Login/dashboard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "GetMockTest",
+    "RelativePath": "api/MockTest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "UpdateMockTest",
+    "RelativePath": "api/MockTest/{mocktestid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mocktestid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "mcktst",
+        "Type": "MockInterviewQ_A.Model.MockTest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "DeleteMockTest",
+    "RelativePath": "api/MockTest/{mocktestid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mocktestid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "AutoSave",
+    "RelativePath": "api/MockTest/autosave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mcktst",
+        "Type": "MockInterviewQ_A.Model.MockTest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "CreateMockTest",
+    "RelativePath": "api/MockTest/CreateMockTest",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mcktst",
+        "Type": "MockInterviewQ_A.Model.MockTest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "GetMockTest",
+    "RelativePath": "api/MockTest/download-question/{filename}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filename",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "GetScores",
+    "RelativePath": "api/MockTest/GetScores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "PostScore",
+    "RelativePath": "api/MockTest/PostScore",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "score",
+        "Type": "MockInterviewQ_A.Model.MockTest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.MockTestController",
+    "Method": "SubmitAnswers",
+    "RelativePath": "api/MockTest/SubmitAnswers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mcktst",
+        "Type": "MockInterviewQ_A.Model.MockTest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.UserRegistrationController",
+    "Method": "GetUserRegistration",
+    "RelativePath": "api/UserRegistration",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.UserRegistrationController",
+    "Method": "UpdateUserRegistration",
+    "RelativePath": "api/UserRegistration/{userid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "userreg",
+        "Type": "MockInterviewQ_A.Model.UserRegistration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.UserRegistrationController",
+    "Method": "DeleteUserRegistration",
+    "RelativePath": "api/UserRegistration/{userid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userid",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.UserRegistrationController",
+    "Method": "CreateUserRegistration",
+    "RelativePath": "api/UserRegistration/CreateUserRegistration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userreg",
+        "Type": "MockInterviewQ_A.Model.UserRegistration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MockInterviewQ_A.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[MockInterviewQ_A.WeatherForecast, MockInterviewQA, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Gayathri\\MockInterviewQ\u0026A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{700EC111-B1A3-4DB2-9FE4-AF18CBC49E01}|MockInterviewQA.csproj|d:\\gayathri\\mockinterviewq\u0026a\\controllers\\mocktestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{700EC111-B1A3-4DB2-9FE4-AF18CBC49E01}|MockInterviewQA.csproj|solutionrelative:controllers\\mocktestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{700EC111-B1A3-4DB2-9FE4-AF18CBC49E01}|MockInterviewQA.csproj|d:\\gayathri\\mockinterviewq\u0026a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{700EC111-B1A3-4DB2-9FE4-AF18CBC49E01}|MockInterviewQA.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{700EC111-B1A3-4DB2-9FE4-AF18CBC49E01}|MockInterviewQA.csproj|d:\\gayathri\\mockinterviewq\u0026a\\model\\mocktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{700EC111-B1A3-4DB2-9FE4-AF18CBC49E01}|MockInterviewQA.csproj|solutionrelative:model\\mocktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Gayathri\\MockInterviewQ\u0026A\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Gayathri\\MockInterviewQ\u0026A\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T18:20:06.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MockTest.cs",
+              "DocumentMoniker": "D:\\Gayathri\\MockInterviewQ\u0026A\\Model\\MockTest.cs",
+              "RelativeDocumentMoniker": "Model\\MockTest.cs",
+              "ToolTip": "D:\\Gayathri\\MockInterviewQ\u0026A\\Model\\MockTest.cs",
+              "RelativeToolTip": "Model\\MockTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T18:00:55.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MockTestController.cs",
+              "DocumentMoniker": "D:\\Gayathri\\MockInterviewQ\u0026A\\Controllers\\MockTestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MockTestController.cs",
+              "ToolTip": "D:\\Gayathri\\MockInterviewQ\u0026A\\Controllers\\MockTestController.cs",
+              "RelativeToolTip": "Controllers\\MockTestController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAJwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T14:44:58.039Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
